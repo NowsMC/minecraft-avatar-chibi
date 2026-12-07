@@ -1,43 +1,28 @@
 # @nows/minecraft-avatar-chibi
 
+![Node.js 18+](https://img.shields.io/badge/Node.js-18%2B-339933?logo=node.js&logoColor=white)
+
 Render Minecraft skins as chibi pixel art.
 
-```bash
+```sh
 npm i @nows/minecraft-avatar-chibi
 ```
 
 ```ts
-import { Chibi, composeSheet, savePng } from "@nows/minecraft-avatar-chibi";
+import { Chibi, savePng } from "@nows/minecraft-avatar-chibi";
 
-const chibi = await Chibi.load("skin.png", { size: 32 });
-
-await savePng("front.png", chibi.render());
-await savePng("turns.png", composeSheet(
-  chibi.angles({ angles: [-45, 0, 45] }).map((view) => view.image),
-));
-await savePng("walk.png", composeSheet(chibi.walk({ frames: 4 })));
+const chibi = await Chibi.load("skin.png");
+await savePng("chibi.png", chibi.render());
+await savePng("views.png", chibi.sheet({ angles: [-45, 0, 45] }));
 ```
 
-Add a held item:
+Supports 64x64, legacy 64x32, and HD skins; slim arms are detected automatically. Inputs: PNG paths, bytes, or raw RGBA. `Chibi.load` also accepts HTTP(S) URLs. Supports custom poses, gaits, and held items.
 
-```ts
-const armed = chibi.holding({
-  image: "sword.png",
-  size: 11,
-  anchor: [0.1, 0.1],
-  armAngle: 30,
-});
-
-armed.render({ angle: 30 });
+```sh
+npx --package @nows/minecraft-avatar-chibi chibi skin.png --out out --item sword.png
+npx --package @nows/minecraft-avatar-chibi chibi --help
 ```
 
-The function API provides `renderChibi`, `renderAngles`, `renderWalk`, `renderWalkAngles`, and `fitScale`. PNG and raw RGBA helpers include `loadImage`, `decodePng`, `encodePng`, `savePng`, `composeSheet`, `scaleNearest`, and `flipHorizontal`.
-
-CLI:
-
-```bash
-npx @nows/minecraft-avatar-chibi skin.png --out out --item sword.png
-chibi --help
-```
+The CLI writes view and walk sheets. Use `--sheet-only` to skip individual PNGs or `--no-walk` to skip walk output.
 
 Apache-2.0
