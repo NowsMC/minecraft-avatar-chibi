@@ -25,4 +25,4 @@ npx --package @nowsmc/minecraft-avatar-chibi chibi --help
 
 The CLI writes view and walk sheets. Use `--sheet-only` to skip individual PNGs or `--no-walk` to skip walk output.
 
-Apache-2.0
+[Repository](https://github.com/NowsMC/minecraft-avatar-chibi) · Apache-2.0
