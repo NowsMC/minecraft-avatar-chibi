@@ -1,4 +1,4 @@
-v0.1.0
+v1.0.0
 Render Minecraft skins as chibi pixel art, including angle and walk views.
 Support held items, custom poses and gaits, and PNG/RGBA inputs.
 Include a CLI. Licensed under Apache-2.0.
