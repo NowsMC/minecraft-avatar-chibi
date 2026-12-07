@@ -1,0 +1,9 @@
+export const DEFAULT_ANGLES = [-45, -30, -20, 0, 20, 30, 45];
+export const DEFAULT_WALK_ANGLES = [0, -45, 45];
+export const DEFAULT_OUTLINE = "#16161e";
+export const DEFAULT_SIZE = 32;
+export const DEFAULT_SAMPLES = 4;
+export const DEFAULT_PITCH = 12;
+export const DEFAULT_FRAMES = 4;
+export const DEFAULT_SWING = 30;
+export const FIT_SWING = 35;
