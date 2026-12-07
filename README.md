@@ -1,13 +1,13 @@
-# @nows/chibi
+# @nows/minecraft-avatar-chibi
 
 Render Minecraft skins as chibi pixel art.
 
 ```bash
-npm i @nows/chibi
+npm i @nows/minecraft-avatar-chibi
 ```
 
 ```ts
-import { Chibi, composeSheet, savePng } from "@nows/chibi";
+import { Chibi, composeSheet, savePng } from "@nows/minecraft-avatar-chibi";
 
 const chibi = await Chibi.load("skin.png", { size: 32 });
 
@@ -36,7 +36,7 @@ The function API provides `renderChibi`, `renderAngles`, `renderWalk`, `renderWa
 CLI:
 
 ```bash
-npx @nows/chibi skin.png --out out --item sword.png
+npx @nows/minecraft-avatar-chibi skin.png --out out --item sword.png
 chibi --help
 ```
 
