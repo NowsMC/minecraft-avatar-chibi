@@ -40,4 +40,4 @@ npx @nows/minecraft-avatar-chibi skin.png --out out --item sword.png
 chibi --help
 ```
 
-MIT
+Apache-2.0
