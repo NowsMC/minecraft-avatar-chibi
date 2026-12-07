@@ -4,10 +4,10 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { fetchMinecraftProfileSession } from "@magicyan/minecraft";
 import test from "node:test";
-import { Chibi, decodePng, savePng } from "../src/index";
+import { Chibi, decodePng, savePng } from "../../src/index";
 
 const UUID = "6e49d92d-9cf3-46f9-8218-6be4afb135d6";
-const OUTPUT_DIR = fileURLToPath(new URL("../renders/", import.meta.url));
+const OUTPUT_DIR = fileURLToPath(new URL("../../renders/", import.meta.url));
 
 test(
   "fetches the sample Minecraft skin and exports renders",

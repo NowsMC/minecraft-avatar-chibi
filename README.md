@@ -25,6 +25,4 @@ npx --package @nowsmc/minecraft-avatar-chibi chibi --help
 
 The CLI writes view and walk sheets. Use `--sheet-only` to skip individual PNGs or `--no-walk` to skip walk output.
 
-`npm test` fetches the sample skin and regenerates `renders/` (internet required).
-
 [Repository](https://github.com/NowsMC/minecraft-avatar-chibi) · Apache-2.0
