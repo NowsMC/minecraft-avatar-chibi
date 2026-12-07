@@ -4,6 +4,8 @@
 
 Render Minecraft skins as chibi pixel art.
 
+![Minecraft chibi views](renders/6e49d92d-9cf3-46f9-8218-6be4afb135d6_views.png)
+
 ```sh
 npm i @nowsmc/minecraft-avatar-chibi
 ```
