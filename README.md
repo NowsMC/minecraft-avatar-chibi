@@ -1,6 +1,6 @@
 # @nowsmc/minecraft-avatar-chibi
 
-![Node.js 18+](https://img.shields.io/badge/Node.js-18%2B-339933?logo=node.js&logoColor=white)
+![Node.js 24+](https://img.shields.io/badge/Node.js-24%2B-339933?logo=node.js&logoColor=white)
 
 Render Minecraft skins as chibi pixel art.
 
