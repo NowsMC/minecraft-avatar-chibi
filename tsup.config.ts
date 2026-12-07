@@ -7,13 +7,13 @@ export default defineConfig([
     dts: true,
     clean: true,
     outDir: "dist",
-    target: "node24",
+    target: "node22",
   },
   {
     entry: ["src/cli.ts"],
     format: ["esm"],
     clean: false,
     outDir: "dist",
-    target: "node24",
+    target: "node22",
   },
 ]);
