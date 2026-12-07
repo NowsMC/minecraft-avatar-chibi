@@ -1,15 +1,15 @@
-# @nows/minecraft-avatar-chibi
+# @nowsmc/minecraft-avatar-chibi
 
 ![Node.js 18+](https://img.shields.io/badge/Node.js-18%2B-339933?logo=node.js&logoColor=white)
 
 Render Minecraft skins as chibi pixel art.
 
 ```sh
-npm i @nows/minecraft-avatar-chibi
+npm i @nowsmc/minecraft-avatar-chibi
 ```
 
 ```ts
-import { Chibi, savePng } from "@nows/minecraft-avatar-chibi";
+import { Chibi, savePng } from "@nowsmc/minecraft-avatar-chibi";
 
 const chibi = await Chibi.load("skin.png");
 await savePng("chibi.png", chibi.render());
@@ -19,8 +19,8 @@ await savePng("views.png", chibi.sheet({ angles: [-45, 0, 45] }));
 Supports 64x64, legacy 64x32, and HD skins; slim arms are detected automatically. Inputs: PNG paths, bytes, or raw RGBA. `Chibi.load` also accepts HTTP(S) URLs. Supports custom poses, gaits, and held items.
 
 ```sh
-npx --package @nows/minecraft-avatar-chibi chibi skin.png --out out --item sword.png
-npx --package @nows/minecraft-avatar-chibi chibi --help
+npx --package @nowsmc/minecraft-avatar-chibi chibi skin.png --out out --item sword.png
+npx --package @nowsmc/minecraft-avatar-chibi chibi --help
 ```
 
 The CLI writes view and walk sheets. Use `--sheet-only` to skip individual PNGs or `--no-walk` to skip walk output.
